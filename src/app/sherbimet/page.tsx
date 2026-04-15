@@ -11,7 +11,7 @@ export default function ServicesPage() {
       <PageHeader
         title="Shërbimet Tona"
         subtitle="Zbuloni gamën e plotë të shërbimeve që ofrojmë për ju"
-        backgroundImage="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1920&q=80&fit=crop"
+        backgroundImage="/sherbimet-bg.jpeg"
       />
 
       {/* Services Detail */}

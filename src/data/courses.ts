@@ -1,55 +1,163 @@
 import { Course } from "@/types";
 
 export const courses: Course[] = [
+  // --- Patenta ---
   {
     id: 1,
-    name: "Kategoria B - Standard",
-    description:
-      "Kursi standard për patentë automjeti. Përfshin mësime teorike dhe praktike për të gjithë ata që duan të mësojnë ngasjen.",
-    price: "250€",
-    duration: "3 muaj",
-    image:
-      "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&q=80&fit=crop",
-    features: [
-      "30 orë mësim teorik",
-      "35 orë praktikë në rrugë",
-      "Material mësimor i përfshirë",
-      "Provim simulues falas",
-      "Certifikatë përfundimi",
-    ],
+    name: "Kategoria A1, A2",
+    description: "Motorr - Patentë për motoçikleta të lehta dhe të rënda.",
+    image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600&q=80&fit=crop",
+    category: "patente",
   },
   {
     id: 2,
-    name: "Kategoria B - Intensiv",
-    description:
-      "Kursi intensiv për ata që duan të marrin patentën sa më shpejt. Orë të përditshme me instruktorë të dedikuar.",
-    price: "350€",
-    duration: "1.5 muaj",
-    image:
-      "https://images.unsplash.com/photo-1549317661-bd32c8ce0afa?w=600&q=80&fit=crop",
-    features: [
-      "30 orë mësim teorik",
-      "40 orë praktikë intensive",
-      "Instruktor i dedikuar",
-      "Orar fleksibël",
-      "Garanci kalimi në provim",
-    ],
+    name: "Kategoria B1",
+    description: "Autoveturë / Automat - Patentë për automjete me kambio automatike.",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&q=80&fit=crop",
+    category: "patente",
   },
   {
     id: 3,
-    name: "Kategoria A - Motoçikletë",
-    description:
-      "Kursi për patentë motoçiklete. Mësoni të ngasni me siguri në të gjitha kushtet e rrugës.",
-    price: "200€",
-    duration: "2 muaj",
-    image:
-      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600&q=80&fit=crop",
-    features: [
-      "20 orë mësim teorik",
-      "25 orë praktikë",
-      "Pajisje mbrojtëse të përfshira",
-      "Pistë private për praktikë",
-      "Certifikatë përfundimi",
-    ],
+    name: "Kategoria B",
+    description: "Autoveturë / Manual - Patentë për automjete me kambio manuale.",
+    image: "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 4,
+    name: "Kategoria BE",
+    description: "Autoveturë me rimorkio - Patentë për automjete me rimorkio.",
+    image: "https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 5,
+    name: "Kategoria C1",
+    description: "Mini kamion - Patentë për automjete transporti deri në 7.5 tonë.",
+    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 6,
+    name: "Kategoria C",
+    description: "Kamion - Patentë për automjete të rënda transporti mbi 7.5 tonë.",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 7,
+    name: "Kategoria CE",
+    description: "Trailer - Patentë për kamion me gjysmë-rimorkio (trailer).",
+    image: "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 8,
+    name: "Kategoria D1",
+    description: "Minibus - Patentë për minibusë deri në 16 pasagjerë.",
+    image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 9,
+    name: "Kategoria D",
+    description: "Autobus - Patentë për autobusë me mbi 16 pasagjerë.",
+    image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+  {
+    id: 10,
+    name: "Kategoria DE",
+    description: "Artikular - Patentë për autobusë të artikuluar.",
+    image: "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=600&q=80&fit=crop",
+    category: "patente",
+  },
+
+  // --- ÇAP ---
+  {
+    id: 11,
+    name: "ÇAP / Udhëtarësh",
+    description: "Certifikatë e Aftësisë Profesionale për transport udhëtarësh.",
+    image: "https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 12,
+    name: "ÇAP / Minibus - D1",
+    description: "Certifikatë e Aftësisë Profesionale për drejtimin e minibusëve.",
+    image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 13,
+    name: "ÇAP / Autobus - D",
+    description: "Certifikatë e Aftësisë Profesionale për drejtimin e autobusëve.",
+    image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 14,
+    name: "ÇAP / Artikular - DE",
+    description: "Certifikatë e Aftësisë Profesionale për autobusë artikular.",
+    image: "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 15,
+    name: "ÇAP / Mallra",
+    description: "Certifikatë e Aftësisë Profesionale për transport mallrash.",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 16,
+    name: "ÇAP / Minikamion - C1",
+    description: "Certifikatë e Aftësisë Profesionale për drejtimin e minikamionëve.",
+    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 17,
+    name: "ÇAP / Kamion - C",
+    description: "Certifikatë e Aftësisë Profesionale për drejtimin e kamionëve.",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+  {
+    id: 18,
+    name: "ÇAP / Trailer - CE",
+    description: "Certifikatë e Aftësisë Profesionale për kamion me trailer.",
+    image: "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?w=600&q=80&fit=crop",
+    category: "cap",
+  },
+
+  // --- Speciale ---
+  {
+    id: 19,
+    name: "DAP",
+    description: "Dëshmi e Aftësisë Profesionale për transport mallrash të rrezikshme.",
+    image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=600&q=80&fit=crop",
+    category: "special",
+  },
+  {
+    id: 20,
+    name: "Buldozierist",
+    description: "Certifikatë për drejtimin e buldozerëve në kantiere ndërtimi.",
+    image: "https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600&q=80&fit=crop",
+    category: "special",
+  },
+  {
+    id: 21,
+    name: "Eskavatorist",
+    description: "Certifikatë për drejtimin e eskavatorëve dhe makineri gërmimi.",
+    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80&fit=crop",
+    category: "special",
+  },
+  {
+    id: 22,
+    name: "Automakinist",
+    description: "Certifikatë për drejtimin e makineri të rënda industriale.",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80&fit=crop",
+    category: "special",
   },
 ];

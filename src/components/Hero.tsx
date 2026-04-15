@@ -6,8 +6,8 @@ export default function Hero() {
     <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <Image
-        src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=1920&q=80&fit=crop"
-        alt="Rrugë malore"
+        src="/hero-bg.jpeg"
+        alt="Auto Shkolla Aureli"
         fill
         className="object-cover"
         priority

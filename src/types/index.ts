@@ -14,8 +14,6 @@ export interface Course {
   id: number;
   name: string;
   description: string;
-  price: string;
-  duration: string;
   image: string;
-  features: string[];
+  category: "patente" | "cap" | "special";
 }

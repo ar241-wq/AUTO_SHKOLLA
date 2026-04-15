@@ -1,6 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import { courses } from "@/data/courses";
-import CourseCard from "./CourseCard";
+
+const featured = courses.filter((c) => ["1", "3", "6", "7", "20", "21"].includes(String(c.id))).slice(0, 6);
 
 export default function CoursesSection() {
   return (
@@ -18,22 +20,49 @@ export default function CoursesSection() {
         {/* Section Header */}
         <div className="text-center mb-16 animate-on-scroll">
           <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-            Zgjidhni Kursin Tuaj
+            Kategoritë e Kurseve
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">
             Kurset Tona
           </h2>
           <p className="text-white/70 max-w-2xl mx-auto leading-relaxed">
-            Kemi kurse për çdo nevojë dhe buxhet. Zgjidhni kursin që ju
-            përshtatet më mirë dhe filloni rrugëtimin tuaj.
+            Ofrojmë 22+ kategori kursesh - nga patenta e automjetit deri te
+            certifikatat speciale për makineri të rënda.
           </p>
         </div>
 
-        {/* Courses Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {courses.map((course) => (
-            <CourseCard key={course.id} {...course} />
+        {/* Featured Grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          {featured.map((course) => (
+            <Link
+              key={course.id}
+              href="/kurset"
+              className="group relative rounded-xl overflow-hidden h-48 block"
+            >
+              <Image
+                src={course.image}
+                alt={course.name}
+                fill
+                className="object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+              <div className="absolute bottom-3 left-3 right-3">
+                <h3 className="text-white text-sm font-bold leading-tight">
+                  {course.name}
+                </h3>
+              </div>
+            </Link>
           ))}
+        </div>
+
+        {/* See All */}
+        <div className="text-center mt-10">
+          <Link
+            href="/kurset"
+            className="inline-block bg-accent hover:bg-accent-dark text-white px-8 py-3.5 rounded-full font-semibold transition-all duration-300 hover:shadow-xl hover:shadow-accent/30"
+          >
+            Shiko Të Gjitha Kurset
+          </Link>
         </div>
       </div>
     </section>

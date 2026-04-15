@@ -1,36 +1,72 @@
+"use client";
+
+import { useState } from "react";
 import PageHeader from "@/components/PageHeader";
 import CourseCard from "@/components/CourseCard";
 import CTASection from "@/components/CTASection";
 import { courses } from "@/data/courses";
 
+const tabs = [
+  { key: "all", label: "Të Gjitha" },
+  { key: "patente", label: "Patenta" },
+  { key: "cap", label: "ÇAP" },
+  { key: "special", label: "Speciale" },
+] as const;
+
+type TabKey = (typeof tabs)[number]["key"];
+
 export default function CoursesPage() {
+  const [activeTab, setActiveTab] = useState<TabKey>("all");
+
+  const filtered =
+    activeTab === "all"
+      ? courses
+      : courses.filter((c) => c.category === activeTab);
+
   return (
     <>
       <PageHeader
         title="Kurset Tona"
-        subtitle="Zgjidhni kursin e duhur për ju dhe filloni menjëherë"
+        subtitle="Zgjidhni kategorinë e duhur për ju dhe filloni menjëherë"
         backgroundImage="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1920&q=80&fit=crop"
       />
 
       {/* Courses Grid */}
       <section className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+          <div className="text-center mb-12">
             <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-              Çmimet dhe Planet
+              Kategoritë
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">
-              Zgjidhni Planin Tuaj
+              Zgjidhni Kategorinë Tuaj
             </h2>
             <p className="text-neutral-dark/60 max-w-2xl mx-auto leading-relaxed">
-              Ofrojmë plane të ndryshme për të përmbushur nevojat e çdokujt.
-              Të gjitha kurset përfshijnë material mësimor dhe provime
-              simuluese.
+              Ofrojmë kurse për të gjitha kategoritë e patentave, ÇAP-eve dhe
+              certifikatave speciale.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {courses.map((course) => (
+          {/* Category Tabs */}
+          <div className="flex flex-wrap justify-center gap-3 mb-12">
+            {tabs.map((tab) => (
+              <button
+                key={tab.key}
+                onClick={() => setActiveTab(tab.key)}
+                className={`px-6 py-2.5 rounded-full font-semibold text-sm transition-all duration-300 ${
+                  activeTab === tab.key
+                    ? "bg-accent text-white shadow-lg shadow-accent/30"
+                    : "bg-neutral-light text-neutral-dark/70 hover:bg-accent/10 hover:text-accent"
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+
+          {/* Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            {filtered.map((course) => (
               <CourseCard key={course.id} {...course} />
             ))}
           </div>
