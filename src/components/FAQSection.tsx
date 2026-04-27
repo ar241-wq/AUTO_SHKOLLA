@@ -15,14 +15,14 @@ const faqs = [
       "Po, mund të na kontaktoni në çdo kohë përmes telefonit në numrat 0696171637 ose 0682064261. Jemi gjithmonë të gatshëm t'ju ndihmojmë.",
   },
   {
-    question: "A japim mësime shtesë falas?",
+    question: "A mund të zgjedh orarin e mësimeve?",
     answer:
-      "Po, nëse nuk ndiheni gati për provimin, ne ofrojmë sesione shtesë praktike falas derisa të ndiheni të sigurt për të dhënë provimin.",
+      "Po, ne ofrojmë orar plotësisht fleksibël. Mund të zgjidhni mësimet në mëngjes, pasdite ose mbrëmje, sipas nevojave tuaja.",
   },
   {
-    question: "A janë librat e përfshira në mësim?",
+    question: "Si është atmosfera në mësimet tona?",
     answer:
-      "Po, të gjitha materialet mësimore dhe librat përfshihen në çmimin e kursit. Nuk keni nevojë të blini asgjë shtesë.",
+      "Mësimet zhvillohen në një atmosferë miqësore dhe inkurajuese. Instruktorët tanë janë të duruar dhe të kuptueshëm, duke ju bërë të ndiheni rehat që nga dita e parë.",
   },
   {
     question: "Cilat kategori patentash ofroni?",
