@@ -50,17 +50,17 @@ export default function AdvantagesCarousel() {
   return (
     <div className="max-w-3xl mx-auto text-center">
       {/* Card */}
-      <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-10 lg:p-14 min-h-[220px] flex flex-col items-center justify-center transition-all duration-500">
-        <h3 className="text-2xl lg:text-3xl font-bold text-white mb-4">
+      <div className="bg-white/10 backdrop-blur-sm rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-14 min-h-[180px] sm:min-h-[220px] flex flex-col items-center justify-center transition-all duration-500">
+        <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3 sm:mb-4">
           {item.title}
         </h3>
-        <p className="text-white/80 leading-relaxed text-lg max-w-xl">
+        <p className="text-white/80 leading-relaxed text-base sm:text-lg max-w-xl">
           {item.desc}
         </p>
       </div>
 
       {/* Controls */}
-      <div className="flex items-center justify-center gap-6 mt-8">
+      <div className="flex items-center justify-center gap-4 sm:gap-6 mt-6 sm:mt-8">
         <button
           onClick={prev}
           className="w-12 h-12 rounded-full border-2 border-white/30 hover:border-white hover:bg-white/10 flex items-center justify-center transition-all duration-300"

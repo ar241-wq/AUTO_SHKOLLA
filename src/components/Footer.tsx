@@ -5,17 +5,17 @@ import { navLinks } from "@/data/navigation";
 export default function Footer() {
   return (
     <footer className="bg-black text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-12 text-center md:text-left">
           {/* Column 1: Logo */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
+            <div className="flex items-center justify-center md:justify-start mb-4">
               <Image
                 src="/logo.png"
                 alt="Auto Shkolla Igli"
-                width={50}
-                height={50}
-                className="object-contain"
+                width={160}
+                height={160}
+                className="object-contain w-28 h-28 sm:w-32 sm:h-32 md:w-40 md:h-40"
               />
             </div>
           </div>

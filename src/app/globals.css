@@ -93,6 +93,15 @@ body {
   animation-range: entry 0% entry 25%;
 }
 
+/* Prevent horizontal overflow on mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
 /* Hide scrollbar but keep functionality */
 .scrollbar-hide {
   -ms-overflow-style: none;

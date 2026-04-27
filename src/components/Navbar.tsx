@@ -30,15 +30,15 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-20 sm:h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <Image
               src="/logo.png"
               alt="Auto Shkolla Igli"
-              width={50}
-              height={50}
-              className="object-contain"
+              width={120}
+              height={120}
+              className="object-contain w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24"
             />
           </Link>
 

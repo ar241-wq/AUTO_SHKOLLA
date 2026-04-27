@@ -63,7 +63,7 @@ export default function FAQSection() {
                   onClick={() =>
                     setOpenIndex(openIndex === index ? null : index)
                   }
-                  className="w-full flex items-center justify-between px-6 py-5 text-left"
+                  className="w-full flex items-center justify-between px-4 sm:px-6 py-4 sm:py-5 text-left"
                 >
                   <span
                     className={`font-semibold pr-4 transition-colors duration-300 ${
@@ -95,7 +95,7 @@ export default function FAQSection() {
                     openIndex === index ? "max-h-48 opacity-100" : "max-h-0 opacity-0"
                   }`}
                 >
-                  <p className="px-6 pb-5 text-neutral-dark/70 leading-relaxed">
+                  <p className="px-4 sm:px-6 pb-4 sm:pb-5 text-neutral-dark/70 leading-relaxed text-sm sm:text-base">
                     {faq.answer}
                   </p>
                 </div>
@@ -111,19 +111,19 @@ export default function FAQSection() {
                 alt="Instruktori me studentin"
                 width={800}
                 height={700}
-                className="object-cover w-full h-[500px] lg:h-[600px]"
+                className="object-cover w-full h-[300px] sm:h-[400px] lg:h-[600px]"
               />
               {/* Overlay Card */}
-              <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md rounded-xl p-5 shadow-lg">
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center shrink-0">
+              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md rounded-xl p-3 sm:p-5 shadow-lg">
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent rounded-full flex items-center justify-center shrink-0">
                     <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
                   </div>
                   <div>
                     <p className="text-sm text-neutral-dark/60">Keni pyetje? Na telefononi</p>
-                    <p className="text-lg font-bold text-primary">0696171637 - 0682064261</p>
+                    <p className="text-sm sm:text-lg font-bold text-primary">0696171637 - 0682064261</p>
                   </div>
                 </div>
               </div>
