@@ -8,7 +8,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         title="Rreth Nesh"
-        subtitle="Njihuni me ekipin dhe historinë e Auto Shkolla Aureli"
+        subtitle="Njihuni me ekipin dhe historinë e Auto Shkolla Igli"
         backgroundImage="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1920&q=80&fit=crop"
       />
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
                 Mbi 10 Vjet Duke Formuar Shoferë të Sigurt
               </h2>
               <p className="text-neutral-dark/70 leading-relaxed mb-4">
-                Auto Shkolla Aureli u themelua në vitin 2014 në Tiranë me
+                Auto Shkolla Igli u themelua në vitin 2014 në Tiranë me
                 vizionin për të ndryshuar mënyrën se si mësohet drejtimi i
                 automjeteve në Shqipëri. Qëllimi ynë ka qenë gjithmonë i
                 thjeshtë: të formojmë shoferë të përgjegjshëm që kontribuojnë

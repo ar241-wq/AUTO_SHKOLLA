@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { navLinks } from "@/data/navigation";
 
@@ -32,20 +33,13 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div
-              className={`w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white text-lg ${
-                scrolled ? "bg-primary" : "bg-accent"
-              } transition-colors duration-300`}
-            >
-              A
-            </div>
-            <span
-              className={`text-xl font-bold transition-colors duration-300 ${
-                scrolled ? "text-primary" : "text-white"
-              }`}
-            >
-              Auto Shkolla Aureli
-            </span>
+            <Image
+              src="/logo.png"
+              alt="Auto Shkolla Igli"
+              width={50}
+              height={50}
+              className="object-contain"
+            />
           </Link>
 
           {/* Desktop Nav Links */}

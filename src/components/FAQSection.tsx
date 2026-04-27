@@ -5,34 +5,34 @@ import Image from "next/image";
 
 const faqs = [
   {
-    question: "Sa kohë zgjat procesi i marrjes së patentës?",
+    question: "Pse të zgjidhni Auto Shkolla Igli?",
     answer:
-      "Procesi zakonisht zgjat 2-3 muaj për kursin standard, ose 6 javë për kursin intensiv. Kjo varet nga disponueshmëria juaj dhe shpejtësia e mësimit.",
+      "Ne kemi mbi 10 vjet përvojë në formimin e shoferëve të sigurt. Instruktorët tanë janë profesionistë të çertifikuar dhe automjetet tona janë moderne me të gjitha pajisjet e sigurisë.",
   },
   {
-    question: "A mund të zgjedh orarin e mësimeve?",
+    question: "A është e lehtë të na kontaktoni?",
     answer:
-      "Po, ne ofrojmë orar plotësisht fleksibël. Mund të zgjidhni mësimet në mëngjes, pasdite ose mbrëmje, sipas nevojave tuaja.",
+      "Po, mund të na kontaktoni në çdo kohë përmes telefonit në numrat 0696171637 ose 0682064261. Jemi gjithmonë të gatshëm t'ju ndihmojmë.",
   },
   {
-    question: "Çfarë ndodh nëse nuk kaloj provimin?",
+    question: "A japim mësime shtesë falas?",
     answer:
-      "Nëse nuk kaloni provimin, ne ofrojmë sesione shtesë praktike falas për t'ju përgatitur për provimin e dytë. Sukesi juaj është prioriteti ynë.",
+      "Po, nëse nuk ndiheni gati për provimin, ne ofrojmë sesione shtesë praktike falas derisa të ndiheni të sigurt për të dhënë provimin.",
   },
   {
-    question: "A përfshihen materialet mësimore në çmim?",
+    question: "A janë librat e përfshira në mësim?",
     answer:
-      "Po, të gjitha materialet mësimore, librat, testet simuluese dhe aksesi në platformën tonë online përfshihen në çmimin e kursit.",
+      "Po, të gjitha materialet mësimore dhe librat përfshihen në çmimin e kursit. Nuk keni nevojë të blini asgjë shtesë.",
   },
   {
     question: "Cilat kategori patentash ofroni?",
     answer:
-      "Aktualisht ofrojmë kurse për Kategorinë B (automjete) dhe Kategorinë A (motoçikletë). Kontaktoni për informacion mbi kategori të tjera.",
+      "Ofrojmë kurse për të gjitha kategoritë e patentave duke përfshirë A, B, C, D, BE, CE, DE, si dhe ÇAP dhe DAP.",
   },
   {
-    question: "A ka mundësi pagese me këste?",
+    question: "Si mund të regjistrohem?",
     answer:
-      "Po, ofrojmë mundësi pagese me këste pa interes. Mund ta ndani pagesën në 2-3 këste gjatë kohëzgjatjes së kursit.",
+      "Mund të regjistroheni duke na kontaktuar në telefon ose duke vizituar zyrat tona. Procesi i regjistrimit është i shpejtë dhe i thjeshtë.",
   },
 ];
 
@@ -123,7 +123,7 @@ export default function FAQSection() {
                   </div>
                   <div>
                     <p className="text-sm text-neutral-dark/60">Keni pyetje? Na telefononi</p>
-                    <p className="text-lg font-bold text-primary">+355 69 123 4567</p>
+                    <p className="text-lg font-bold text-primary">0696171637 - 0682064261</p>
                   </div>
                 </div>
               </div>

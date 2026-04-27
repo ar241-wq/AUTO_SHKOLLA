@@ -80,7 +80,7 @@ export default function ServicesPage() {
               Pse Ne
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">
-              Avantazhet e Auto Shkolla Aureli
+              Avantazhet e Auto Shkolla Igli
             </h2>
           </div>
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { navLinks } from "@/data/navigation";
 
 export default function Footer() {
@@ -6,19 +7,17 @@ export default function Footer() {
     <footer className="bg-black text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-          {/* Column 1: About */}
+          {/* Column 1: Logo */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-accent flex items-center justify-center font-bold text-white text-lg">
-                A
-              </div>
-              <span className="text-xl font-bold text-accent">Auto Shkolla Aureli</span>
+              <Image
+                src="/logo.png"
+                alt="Auto Shkolla Igli"
+                width={50}
+                height={50}
+                className="object-contain"
+              />
             </div>
-            <p className="text-white/60 leading-relaxed">
-              Auto Shkolla Aureli është shkolla më e besueshme e drejtimit në
-              Tiranë. Me mbi 10 vjet përvojë, ne ju ndihmojmë të bëheni
-              shoferë të sigurt dhe të përgjegjshëm.
-            </p>
           </div>
 
           {/* Column 2: Contact */}
@@ -31,13 +30,7 @@ export default function Footer() {
                 <svg className="w-5 h-5 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
-                +355 69 123 4567
-              </li>
-              <li className="flex items-center gap-3">
-                <svg className="w-5 h-5 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-                info@autoshkolla-aureli.al
+                0696171637 - 0682064261
               </li>
               <li className="flex items-start gap-3">
                 <svg className="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -72,12 +65,9 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center">
           <p className="text-white/40 text-sm">
-            © 2026 Auto Shkolla Aureli. Të gjitha të drejtat e rezervuara.
-          </p>
-          <p className="text-white/40 text-sm">
-            Krijuar me dashuri në Tiranë
+            © 2026 Auto Shkolla Igli. Të gjitha të drejtat e rezervuara.
           </p>
         </div>
       </div>

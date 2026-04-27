@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Auto Shkolla Aureli | Shkollë e Drejtimit në Tiranë",
+  title: "Auto Shkolla Igli | Shkollë e Drejtimit në Tiranë",
   description:
-    "Auto Shkolla Aureli - shkolla më e besueshme e drejtimit në Tiranë. Mësoni të ngasni me siguri me instruktorët tanë profesionistë.",
+    "Auto Shkolla Igli - shkolla më e besueshme e drejtimit në Tiranë. Mësoni të ngasni me siguri me instruktorët tanë profesionistë.",
 };
 
 export default function RootLayout({

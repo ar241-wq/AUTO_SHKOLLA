@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import PageHeader from "@/components/PageHeader";
 
 export default function ContactPage() {
@@ -137,16 +136,20 @@ export default function ContactPage() {
               )}
             </div>
 
-            {/* Contact Info + Image */}
+            {/* Contact Info + Map */}
             <div className="animate-on-scroll-right">
-              {/* Image */}
+              {/* Map */}
               <div className="relative rounded-2xl overflow-hidden shadow-2xl mb-10">
-                <Image
-                  src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800&q=80&fit=crop"
-                  alt="Zyra jonë"
-                  width={800}
-                  height={400}
-                  className="object-cover w-full h-[280px]"
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2996.0!2d19.8039722!3d41.3243889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDE5JzI3LjgiTiAxOcKwNDgnMTQuMyJF!5e0!3m2!1sen!2s!4v1714000000000"
+                  width="100%"
+                  height="280"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="rounded-2xl"
+                  title="Vendndodhja e Auto Shkolla Igli"
                 />
               </div>
 
@@ -173,19 +176,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-bold text-primary mb-1">Telefon</h3>
-                    <p className="text-neutral-dark/70 text-sm">+355 69 123 4567</p>
-                  </div>
-                </div>
-
-                <div className="bg-neutral-light rounded-xl p-6 flex items-start gap-4 hover:shadow-md transition-shadow duration-300">
-                  <div className="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center shrink-0">
-                    <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-primary mb-1">Email</h3>
-                    <p className="text-neutral-dark/70 text-sm">info@autoshkolla-aureli.al</p>
+                    <p className="text-neutral-dark/70 text-sm">0696171637 - 0682064261</p>
                   </div>
                 </div>
 

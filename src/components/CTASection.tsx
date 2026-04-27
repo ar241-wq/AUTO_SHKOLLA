@@ -21,7 +21,7 @@ export default function CTASection() {
         </h2>
         <p className="text-white/90 text-lg sm:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
           Mos prisni më! Regjistrohuni sot dhe bëhuni pjesë e mijëra
-          studentëve që kanë marrë patentën me sukses në Auto Shkolla Aureli.
+          studentëve që kanë marrë patentën me sukses në Auto Shkolla Igli.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
@@ -31,7 +31,7 @@ export default function CTASection() {
             Shiko Kurset
           </Link>
           <a
-            href="tel:+35569123456"
+            href="tel:+355696171637"
             className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300"
           >
             Na Kontaktoni

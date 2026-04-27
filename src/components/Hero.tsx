@@ -7,7 +7,7 @@ export default function Hero() {
       {/* Background Image */}
       <Image
         src="/hero-bg.jpeg"
-        alt="Auto Shkolla Aureli"
+        alt="Auto Shkolla Igli"
         fill
         className="object-cover"
         priority
@@ -27,7 +27,7 @@ export default function Hero() {
           <span className="text-accent">me Besim</span>
         </h1>
         <p className="text-lg sm:text-xl text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed">
-          Filloni udhëtimin tuaj drejt lirisë me Auto Shkolla Aureli.
+          Filloni udhëtimin tuaj drejt lirisë me Auto Shkolla Igli.
           Instruktorë profesionistë, automjete moderne dhe metodë mësimore e
           provuar.
         </p>

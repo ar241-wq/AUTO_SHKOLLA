@@ -37,7 +37,7 @@ export default function AboutPreview() {
               Shkolla e Drejtimit që Kujdeset për Ju
             </h2>
             <p className="text-neutral-dark/70 leading-relaxed mb-4">
-              Auto Shkolla Aureli u themelua me misionin për të ofruar
+              Auto Shkolla Igli u themelua me misionin për të ofruar
               arsimin më të mirë të drejtimit në Shqipëri. Ne besojmë se çdo
               person meriton të mësojë të ngasë në mënyrë të sigurt dhe me
               besim.

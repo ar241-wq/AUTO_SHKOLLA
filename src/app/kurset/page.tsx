@@ -86,16 +86,16 @@ export default function CoursesPage() {
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
-                  href="tel:+35569123456"
+                  href="tel:+355696171637"
                   className="bg-primary hover:bg-primary-light text-white px-8 py-3.5 rounded-full font-semibold text-center transition-all duration-300 hover:shadow-lg"
                 >
                   Telefononi Tani
                 </a>
                 <a
-                  href="mailto:info@autoshkolla-aureli.al"
+                  href="/kontakt"
                   className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3.5 rounded-full font-semibold text-center transition-all duration-300"
                 >
-                  Dërgo Email
+                  Na Kontaktoni
                 </a>
               </div>
             </div>
